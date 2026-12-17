@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/timer"
+        android:icon="@drawable/tomato_svgrepo_com__1_"
+        android:iconTint="@color/selector_icon_tint"
+        android:title="timer"
+        android:background="@drawable/circularprofile"/>
+    <item
+        android:id="@+id/exercise"
+        android:icon="@drawable/dumbell"
+        android:iconTint="@color/selector_icon_tint"
+        android:title="exercise"
+        android:background="@drawable/circularprofile"/>
+    <item
+        android:id="@+id/profile"
+        android:icon="@drawable/profile"
+        android:iconTint="@color/selector_icon_tint"
+        android:title="profile"
+        android:background="@drawable/circularprofile"/>
+</menu>

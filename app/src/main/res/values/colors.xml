@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="blue">#0000FF</color>
+    <color name="primaryLight">#6200EE</color>
+    <color name="primaryVariantLight">#3700B3</color>
+    <color name="onPrimaryLight">#FFFFFF</color>
+    <color name="primaryDark">#121212</color>  <!-- Dark gray -->
+    <color name="primaryVariantDark">#3700B3</color>  <!-- Purple variant -->
+    <color name="onPrimaryDark">#FFFFFF</color>  <!-- White text -->
+
+</resources>

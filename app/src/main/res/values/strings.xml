@@ -1,0 +1,54 @@
+<resources>
+    <string name="app_name">PomoThink</string>
+
+    <string-array name="Exercise">
+        <item>Jumping Jacks</item>
+        <item>Burpees</item>
+        <item>Push up</item>
+        <item>Arm Circle</item>
+        <item>Plank</item>
+        <item>Sit Ups</item>
+        <item>Squats</item>
+        <item>Lunge Kicks</item>
+        <item>March in Place</item>
+        <item>High Knees</item>
+    </string-array>
+
+
+    <string-array name="Reps">
+        <item>1 minute</item>
+        <item>1 set · 8 reps</item>
+        <item>1 set · 8 reps</item>
+        <item>1 set · 8 reps</item>
+        <item>1 minute</item>
+        <item>1 set · 8 reps</item>
+        <item>1 set · 8 reps</item>
+        <item>1 set · 8 reps</item>
+        <item>1 minute</item>
+        <item>1 set · 8 reps</item>
+    </string-array>
+
+
+    <string-array name="Title">
+        <item>Full Body</item>
+        <item>Full Body</item>
+        <item>Upper Body</item>
+        <item>Upper Body</item>
+        <item>Core</item>
+        <item>Core</item>
+        <item>Lower Body</item>
+        <item>Lower Body</item>
+        <item>Cardio</item>
+        <item>Cardio</item>
+    </string-array>
+
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="title_activity_home_page">HomePage</string>
+    <string name="title_home">Home</string>
+    <string name="title_dashboard">Dashboard</string>
+    <string name="title_notifications">Notifications</string>
+    <string name="title_activity_dashboard">Dashboard</string>
+    <string name="title_activity_navigation">Navigation</string>
+
+
+</resources>

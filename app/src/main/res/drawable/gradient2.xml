@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <gradient
+        android:type="linear"
+        android:angle="0"
+        android:startColor="#FF3131"
+        android:endColor="#FF914D" />
+    <!-- Apply rounded corners only to the bottom -->
+    <corners
+        android:bottomLeftRadius="100dp"
+        android:bottomRightRadius="100dp" />
+    <padding
+        android:left="8dp"
+        android:right="8dp"
+        android:top="4dp"
+        android:bottom="4dp" />
+</shape>
